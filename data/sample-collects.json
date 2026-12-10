@@ -1,0 +1,11 @@
+{
+  "app": "mural-walk",
+  "set": "alder-street-murals",
+  "held": { "mural": 4 },
+  "cards": [
+    { "key": "mural:heron-at-dawn", "type": "mural", "parent": null, "via": null, "collectedAt": "2026-10-03T14:12:00.000Z", "lastCollectedAt": "2026-10-03T14:12:00.000Z", "count": 1, "source": "anonymous" },
+    { "key": "mural:paper-boats", "type": "mural", "parent": null, "via": null, "collectedAt": "2026-10-03T14:31:00.000Z", "lastCollectedAt": "2026-10-03T14:31:00.000Z", "count": 1, "source": "anonymous" },
+    { "key": "mural:bee-alphabet", "type": "mural", "parent": null, "via": null, "collectedAt": "2026-10-03T14:47:00.000Z", "lastCollectedAt": "2026-10-10T11:05:00.000Z", "count": 2, "source": "anonymous" },
+    { "key": "mural:the-mapmaker", "type": "mural", "parent": null, "via": null, "collectedAt": "2026-10-10T11:40:00.000Z", "lastCollectedAt": "2026-10-10T11:40:00.000Z", "count": 1, "source": "anonymous" }
+  ]
+}

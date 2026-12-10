@@ -1,0 +1,14 @@
+{
+  "name": "Alder Street",
+  "meta": { "face": "mural", "listed": false },
+  "cards": [
+    { "key": "mural:heron-at-dawn", "type": "mural", "title": "Heron at Dawn", "subtitle": "No. 12 Alder Street", "fact": "Ines Valdora, 2014", "rarity": "Street", "url": "https://example.org/murals/heron-at-dawn", "data": { "number": 1, "story": "The first mural on the street. A grey heron three floors high stands in the reeds and faces the morning sun." } },
+    { "key": "mural:the-long-table", "type": "mural", "title": "The Long Table", "subtitle": "Side wall of No. 40", "fact": "The Thursday Brush Club, 2017", "rarity": "Street", "url": "https://example.org/murals/the-long-table", "data": { "number": 2, "story": "Forty neighbors sat for the faces at this dinner table, one on each Thursday evening for most of a year." } },
+    { "key": "mural:paper-boats", "type": "mural", "title": "Paper Boats", "subtitle": "The Alder Street steps", "fact": "Sefa Marrow, 2019", "rarity": "Street", "url": "https://example.org/murals/paper-boats", "data": { "number": 3, "story": "Folded boats sail down the stair risers. The picture only lines up when you stand on the bottom step." } },
+    { "key": "mural:the-last-tram", "type": "mural", "title": "The Last Tram", "subtitle": "No. 77, by the old stop", "fact": "Dov Kettering, 2012", "rarity": "Street", "url": "https://example.org/murals/the-last-tram", "data": { "number": 4, "story": "A tram painted where a tram line was planned and never built. Its sign reads Alder Street at both ends." } },
+    { "key": "mural:bee-alphabet", "type": "mural", "title": "Bee Alphabet", "subtitle": "Garden wall of No. 91", "fact": "Lio Fenwright, 2020", "rarity": "Alley", "url": "https://example.org/murals/bee-alphabet", "data": { "number": 5, "story": "Twenty-six bees, each one shaped like a letter. Children from the corner school picked the colors." } },
+    { "key": "mural:nine-windows", "type": "mural", "title": "Nine Windows", "subtitle": "Above the laundry, No. 108", "fact": "Oskar Brennholt, 2015", "rarity": "Alley", "url": "https://example.org/murals/nine-windows", "data": { "number": 6, "story": "Nine painted windows with a cat in each. One window is real, and so is its cat." } },
+    { "key": "mural:the-mapmaker", "type": "mural", "title": "The Mapmaker", "subtitle": "Pell Lane, off Alder Street", "fact": "Ines Valdora and Sefa Marrow, 2021", "rarity": "Hidden", "url": "https://example.org/murals/the-mapmaker", "data": { "number": 7, "story": "A map of the street as it might look in a hundred years. Look for the two painters' own front doors." } },
+    { "key": "mural:small-moon", "type": "mural", "title": "Small Moon", "subtitle": "Under the rail bridge", "fact": "Painter unknown, 2018", "rarity": "Hidden", "url": "https://example.org/murals/small-moon", "data": { "number": 8, "story": "A moon the size of a dinner plate, painted in one night. Nobody has said who made it." } }
+  ]
+}

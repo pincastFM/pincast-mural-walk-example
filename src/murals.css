@@ -1,0 +1,167 @@
+/* The app's theme: the Card room's tokens, with this app's colors and system type. */
+.tt.mural-theme {
+  --ground: #1d1b22;
+  --ground-2: #26232d;
+  --surface: #302c38;
+  --gold: #e9b44c;
+  --gold-2: #f4d58d;
+  --spot: #c8553d;
+  --font-display: Georgia, "Times New Roman", serif;
+  --font-text: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  --font-mono: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+}
+
+/* The app's own face. The kit's destination face draws it, under data-face="mural": a painted wall. */
+.ttf[data-face="mural"].ttf-typo .ttf-art {
+  background:
+    radial-gradient(circle at 28% 24%, #f4d58d 0 10%, transparent 10.5%),
+    radial-gradient(ellipse 46% 30% at 74% 44%, #2a9d8f 0 60%, transparent 61%),
+    linear-gradient(155deg, #c8553d 0 32%, #e9b44c 32% 45%, #3d5a80 45% 66%, #26232d 66%);
+}
+
+html, body {
+  margin: 0;
+  background: #1d1b22;
+}
+
+.mural-note {
+  margin: 0;
+  padding: 8px 16px;
+  background: #302c38;
+  color: #f4d58d;
+  font: 500 13px/1.4 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+}
+
+.mural-note.is-error {
+  background: #5a1f1f;
+  color: #ffd9d4;
+}
+
+/* The one panel for the plaque check. Phone first: one column, big targets, then one row from 720px. */
+.mural-panel {
+  padding: 14px 16px 16px;
+  background: #26232d;
+  border-bottom: 1px solid #3a3544;
+  color: #ece6dc;
+  font: 400 15px/1.4 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+}
+
+.mural-panel-h {
+  margin: 0;
+  font: 700 19px/1.2 Georgia, "Times New Roman", serif;
+  color: #f4d58d;
+}
+
+.mural-panel-p {
+  margin: 4px 0 12px;
+  color: #c9c1b4;
+}
+
+.mural-form {
+  display: grid;
+  grid-template-columns: 1fr auto;
+  gap: 10px;
+  align-items: end;
+}
+
+.mural-pick {
+  grid-column: 1 / -1;
+}
+
+.mural-field {
+  display: grid;
+  gap: 4px;
+  min-width: 0;
+}
+
+.mural-field span {
+  font-size: 13px;
+  font-weight: 600;
+  color: #c9c1b4;
+}
+
+.mural-field select,
+.mural-field input {
+  box-sizing: border-box;
+  width: 100%;
+  height: 48px;
+  padding: 0 12px;
+  border: 1px solid #4a4455;
+  border-radius: 8px;
+  background: #1d1b22;
+  color: #fffaf0;
+  font: 500 16px/1 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+}
+
+.mural-field input {
+  font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+.mural-field input::placeholder {
+  letter-spacing: 0;
+  text-transform: none;
+  font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  color: #857d8f;
+}
+
+.mural-field select:focus-visible,
+.mural-field input:focus-visible,
+.mural-send:focus-visible {
+  outline: 3px solid #e9b44c;
+  outline-offset: 1px;
+}
+
+.mural-send {
+  height: 48px;
+  padding: 0 20px;
+  border: 0;
+  border-radius: 8px;
+  background: #c8553d;
+  color: #fffaf0;
+  font: 700 16px/1 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  cursor: pointer;
+}
+
+.mural-send:disabled {
+  opacity: 0.6;
+  cursor: progress;
+}
+
+.mural-result {
+  margin: 12px 0 0;
+  padding: 10px 12px;
+  border-radius: 8px;
+  background: #302c38;
+  color: #ece6dc;
+}
+
+.mural-result.is-ok {
+  background: #1f3b36;
+  color: #d4f3ec;
+}
+
+.mural-result.is-error {
+  background: #5a1f1f;
+  color: #ffd9d4;
+}
+
+@media (min-width: 720px) {
+  .mural-panel {
+    padding: 16px 32px 18px;
+  }
+
+  .mural-form {
+    grid-template-columns: minmax(200px, 320px) minmax(160px, 240px) auto;
+    justify-content: start;
+  }
+
+  .mural-pick {
+    grid-column: auto;
+  }
+
+  .mural-result {
+    max-width: 720px;
+  }
+}
