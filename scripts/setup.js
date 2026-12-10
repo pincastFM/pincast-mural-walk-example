@@ -124,7 +124,7 @@ export async function runSetup({
     appId = made.app.id
     const endsOn = String(made.app.expiresAt).slice(0, 10)
     out(`Pincast made the test app ${appId}. Its key is saved in .env, which only your account can read and git ignores.\n\n`)
-    out(`To keep this app past ${endsOn}, open this link while signed in to Pincast:\n\n  ${made.claim.url}\n\n`)
+    out(`To keep this app past ${endsOn}, open this link while signed in to Pincast:\n\n  ${made.claim.url}\n\nClaiming the app accepts the Pincast developer terms: https://pincast.fm/developers/terms\n\n`)
   } else {
     const info = keyInfo(key)
     if (!info) {
