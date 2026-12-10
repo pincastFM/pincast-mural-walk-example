@@ -1,5 +1,5 @@
-// Who this app is. To go live, change `id` to the app id in your key. npm run setup does it for a new test app.
-export const APP = { id: 'test-yyf3i5whvk', name: 'Mural Walk', color: '#C8553D' }
+// Who this app is. APP.id is the app id in your key: npm run setup puts it here when it makes a test app, and for a live key you set it yourself.
+export const APP = { id: 'test-muralwalks', name: 'Mural Walk', color: '#C8553D' }
 
 // The set this app shows, as it's named in /v1/sets/:set.
 export const SET_ID = 'alder-street-murals'
